@@ -8,6 +8,8 @@ concurrency:
   cancel-in-progress: false
 jobs:
   collect:
+    # Collection paused on 2026-12-04; external dispatches must not scrape.
+    if: ${{ false }}
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     env:
